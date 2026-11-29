@@ -2,7 +2,7 @@
 
 Classifying Mars surface features from NASA HiRISE orbital images using PyTorch and transfer learning with ResNet18.
 
-![Confusion matrix](confusion_matrix.png)
+<img src="confusion_matrix.png" alt="Confusion matrix" width="500">
 
 ## Overview
 
